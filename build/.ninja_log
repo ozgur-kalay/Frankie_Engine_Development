@@ -1,0 +1,22 @@
+# ninja log v7
+26	1282	8039451823440725	FrankieEngine/CMakeFiles/FrankieEngine.dir/src/frankie_engine.cpp.obj.ddi	f2747910418a0b8c
+48	1317	8039451823671442	FrankieEngine/CMakeFiles/FrankieEngine.dir/src/game.cpp.obj.ddi	86e1e5e064090554
+90	1352	8039451824094210	TestGame/CMakeFiles/TestGame.dir/src/test_game.cpp.obj.ddi	8b326d1bf18340e0
+1389	1526	8039451837065595	TestGame/CMakeFiles/TestGame.dir/CXX.dd	d28c5aa19b261607
+1389	1526	8039451837065595	TestGame/CMakeFiles/TestGame.dir/CXXModules.json	d28c5aa19b261607
+1389	1526	8039451837065595	TestGame/CMakeFiles/TestGame.dir/src/test_game.cpp.obj.modmap	d28c5aa19b261607
+1317	1463	8039451836360139	FrankieEngine/CMakeFiles/FrankieEngine.dir/CXX.dd	da8e0007c3985dab
+1317	1463	8039451836360139	FrankieEngine/CMakeFiles/FrankieEngine.dir/CXXModules.json	da8e0007c3985dab
+1317	1463	8039451836360139	FrankieEngine/CMakeFiles/FrankieEngine.dir/src/frankie_engine.cpp.obj.modmap	da8e0007c3985dab
+1317	1463	8039451836360139	FrankieEngine/CMakeFiles/FrankieEngine.dir/src/game.cpp.obj.modmap	da8e0007c3985dab
+1468	5922	8039451837850894	FrankieEngine/CMakeFiles/FrankieEngine.dir/src/frankie_engine.cpp.obj	decbd51900ee07c2
+1486	6095	8039451838044488	FrankieEngine/CMakeFiles/FrankieEngine.dir/src/game.cpp.obj	d46e9e63bfa1457e
+9164	9738	8039451914826981	FrankieEngine/libFrankieEngine.a	10b51bd36f3eb47
+1531	9069	8039451838501195	TestGame/CMakeFiles/TestGame.dir/src/test_game.cpp.obj	178fe03b2e0599d3
+9738	10846	8039451920576324	TestGame/TestGame.exe	5c14f2ddf66c5fca
+68	1284	8039451823832977	FrankieEngine/CMakeFiles/FrankieEngine.dir/src/scene.cpp.obj.ddi	7f90c1fa28886e32
+1317	1463	8039451836360139	FrankieEngine/CMakeFiles/FrankieEngine.dir/src/scene.cpp.obj.modmap	da8e0007c3985dab
+1508	9164	8039451838270893	FrankieEngine/CMakeFiles/FrankieEngine.dir/src/scene.cpp.obj	bfa0b8cf0376fe86
+117	1389	8039451824358476	TestGame/CMakeFiles/TestGame.dir/src/test_scene.cpp.obj.ddi	685613a0b5b9d68
+1389	1526	8039451837065595	TestGame/CMakeFiles/TestGame.dir/src/test_scene.cpp.obj.modmap	d28c5aa19b261607
+1551	6923	8039451838706327	TestGame/CMakeFiles/TestGame.dir/src/test_scene.cpp.obj	399eacc2e3e4d2

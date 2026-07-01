@@ -1,0 +1,8 @@
+C:/Development/Projects/Cpp/FrankieEngine_Development/build/CMakeFiles/edit_cache.dir
+C:/Development/Projects/Cpp/FrankieEngine_Development/build/CMakeFiles/rebuild_cache.dir
+C:/Development/Projects/Cpp/FrankieEngine_Development/build/FrankieEngine/CMakeFiles/FrankieEngine.dir
+C:/Development/Projects/Cpp/FrankieEngine_Development/build/FrankieEngine/CMakeFiles/edit_cache.dir
+C:/Development/Projects/Cpp/FrankieEngine_Development/build/FrankieEngine/CMakeFiles/rebuild_cache.dir
+C:/Development/Projects/Cpp/FrankieEngine_Development/build/TestGame/CMakeFiles/TestGame.dir
+C:/Development/Projects/Cpp/FrankieEngine_Development/build/TestGame/CMakeFiles/edit_cache.dir
+C:/Development/Projects/Cpp/FrankieEngine_Development/build/TestGame/CMakeFiles/rebuild_cache.dir

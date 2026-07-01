@@ -1,0 +1,11 @@
+{
+"rules": [
+{
+"primary-output": "FrankieEngine/CMakeFiles/FrankieEngine.dir/src/frankie_engine.cpp.o",
+"requires": [
+]
+}
+],
+"version": 0,
+"revision": 0
+}

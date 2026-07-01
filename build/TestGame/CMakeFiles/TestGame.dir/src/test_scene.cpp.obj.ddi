@@ -1,0 +1,11 @@
+{
+"rules": [
+{
+"primary-output": "TestGame\\CMakeFiles\\TestGame.dir\\src\\test_scene.cpp.obj",
+"requires": [
+]
+}
+],
+"version": 0,
+"revision": 0
+}

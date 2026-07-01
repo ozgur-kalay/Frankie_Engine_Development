@@ -1,0 +1,7 @@
+ninja_dyndep_version = 1.0
+build FrankieEngine/CMakeFiles/FrankieEngine.dir/src/frankie_engine.cpp.obj: dyndep
+
+build FrankieEngine/CMakeFiles/FrankieEngine.dir/src/game.cpp.obj: dyndep
+
+build FrankieEngine/CMakeFiles/FrankieEngine.dir/src/scene.cpp.obj: dyndep
+

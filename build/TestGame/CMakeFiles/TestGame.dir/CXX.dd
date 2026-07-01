@@ -1,0 +1,5 @@
+ninja_dyndep_version = 1.0
+build TestGame/CMakeFiles/TestGame.dir/src/test_game.cpp.obj: dyndep
+
+build TestGame/CMakeFiles/TestGame.dir/src/test_scene.cpp.obj: dyndep
+

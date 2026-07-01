@@ -1,0 +1,38 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "GNU",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : {},
+	"database-info" : null,
+	"dir-cur-bld" : "C:/Development/Projects/Cpp/FrankieEngine_Development/build/TestGame",
+	"dir-cur-src" : "C:/Development/Projects/Cpp/FrankieEngine_Development/TestGame",
+	"dir-top-bld" : "C:/Development/Projects/Cpp/FrankieEngine_Development/build",
+	"dir-top-src" : "C:/Development/Projects/Cpp/FrankieEngine_Development",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : 
+	[
+		"C:\\Development\\Projects\\Cpp\\FrankieEngine_Development\\FrankieEngine\\include",
+		"C:\\Development\\Projects\\Cpp\\FrankieEngine_Development\\FrankieEngine\\internal",
+		"C:\\Development\\Projects\\Cpp\\FrankieEngine_Development\\FrankieEngine\\vendor\\raylib\\include",
+		"C:\\Development\\Projects\\Cpp\\FrankieEngine_Development\\FrankieEngine\\vendor\\flecs\\include"
+	],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "C:/Development/Projects/Cpp/FrankieEngine_Development/build/TestGame/CMakeFiles/TestGame.dir",
+	"sources" : 
+	{
+		"TestGame/CMakeFiles/TestGame.dir/src/test_game.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Development/Projects/Cpp/FrankieEngine_Development/TestGame/src/test_game.cpp"
+		},
+		"TestGame/CMakeFiles/TestGame.dir/src/test_scene.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Development/Projects/Cpp/FrankieEngine_Development/TestGame/src/test_scene.cpp"
+		}
+	}
+}

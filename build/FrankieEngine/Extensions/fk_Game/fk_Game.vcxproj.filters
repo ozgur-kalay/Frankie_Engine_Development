@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Development\Projects\Cpp\FrankieEngine_Development\FrankieEngine\Extensions\fk_Game\src\fk_game.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Development\Projects\Cpp\FrankieEngine_Development\FrankieEngine\Extensions\fk_Game\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{8DD7DA61-F927-3906-9E38-D1BA82CB46C9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Development/Projects/Cpp/FrankieEngine_Development/build/cmake_install.cmake",
+		"C:/Development/Projects/Cpp/FrankieEngine_Development/build/FrankieEngine/cmake_install.cmake",
+		"C:/Development/Projects/Cpp/FrankieEngine_Development/build/TestGame/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,62 @@
+================================================================================
+Linker Errors
+Generated: 2026-05-15T08:17:57.187Z
+Total Errors: 19
+================================================================================
+
+[LNK2019] (MSVC)
+unresolved external symbol sscanf referenced in function glad_gl_find_core_gl [C:\Development\Projects\Cpp\FrankieEngine_Development\build\TestGame\TestGame.vcxproj]
+
+[LNK2001] (MSVC)
+unresolved external symbol sscanf [C:\Development\Projects\Cpp\FrankieEngine_Development\build\TestGame\TestGame.vcxproj]
+
+[LNK2001] (MSVC)
+unresolved external symbol sscanf [C:\Development\Projects\Cpp\FrankieEngine_Development\build\TestGame\TestGame.vcxproj]
+
+[LNK2019] (MSVC)
+unresolved external symbol vprintf referenced in function TraceLog [C:\Development\Projects\Cpp\FrankieEngine_Development\build\TestGame\TestGame.vcxproj]
+
+[LNK2019] (MSVC)
+unresolved external symbol ___chkstk_ms referenced in function sinfl_decompress [C:\Development\Projects\Cpp\FrankieEngine_Development\build\TestGame\TestGame.vcxproj]
+
+[LNK2001] (MSVC)
+unresolved external symbol ___chkstk_ms [C:\Development\Projects\Cpp\FrankieEngine_Development\build\TestGame\TestGame.vcxproj]
+
+[LNK2001] (MSVC)
+unresolved external symbol ___chkstk_ms [C:\Development\Projects\Cpp\FrankieEngine_Development\build\TestGame\TestGame.vcxproj]
+
+[LNK2019] (MSVC)
+unresolved external symbol sprintf referenced in function OpenURL [C:\Development\Projects\Cpp\FrankieEngine_Development\build\TestGame\TestGame.vcxproj]
+
+[LNK2001] (MSVC)
+unresolved external symbol sprintf [C:\Development\Projects\Cpp\FrankieEngine_Development\build\TestGame\TestGame.vcxproj]
+
+[LNK2001] (MSVC)
+unresolved external symbol sprintf [C:\Development\Projects\Cpp\FrankieEngine_Development\build\TestGame\TestGame.vcxproj]
+
+[LNK2001] (MSVC)
+unresolved external symbol sprintf [C:\Development\Projects\Cpp\FrankieEngine_Development\build\TestGame\TestGame.vcxproj]
+
+[LNK2019] (MSVC)
+unresolved external symbol fprintf referenced in function SaveFileText [C:\Development\Projects\Cpp\FrankieEngine_Development\build\TestGame\TestGame.vcxproj]
+
+[LNK2019] (MSVC)
+unresolved external symbol opendir referenced in function DirectoryExists [C:\Development\Projects\Cpp\FrankieEngine_Development\build\TestGame\TestGame.vcxproj]
+
+[LNK2019] (MSVC)
+unresolved external symbol closedir referenced in function DirectoryExists [C:\Development\Projects\Cpp\FrankieEngine_Development\build\TestGame\TestGame.vcxproj]
+
+[LNK2019] (MSVC)
+unresolved external symbol readdir referenced in function GetDirectoryFileCountEx [C:\Development\Projects\Cpp\FrankieEngine_Development\build\TestGame\TestGame.vcxproj]
+
+[LNK2019] (MSVC)
+unresolved external symbol __signbitf referenced in function GenImageGradientLinear [C:\Development\Projects\Cpp\FrankieEngine_Development\build\TestGame\TestGame.vcxproj]
+
+[LNK2019] (MSVC)
+unresolved external symbol hypotf referenced in function GenImageGradientRadial [C:\Development\Projects\Cpp\FrankieEngine_Development\build\TestGame\TestGame.vcxproj]
+
+[LNK2001] (MSVC)
+unresolved external symbol _vsnprintf [C:\Development\Projects\Cpp\FrankieEngine_Development\build\TestGame\TestGame.vcxproj]
+
+[LNK1120] (MSVC)
+11 unresolved externals [C:\Development\Projects\Cpp\FrankieEngine_Development\build\TestGame\TestGame.vcxproj]
